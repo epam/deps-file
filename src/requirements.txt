@@ -110,7 +110,7 @@ starlette==0.47.3
 typing_extensions==4.15.0
 typing-inspection==0.4.1
 uamqp==1.6.11
-urllib3==2.5.0
+urllib3==2.7.0
 uvicorn==0.18.3
 wrapt==1.17.3
 yarl==1.20.1
